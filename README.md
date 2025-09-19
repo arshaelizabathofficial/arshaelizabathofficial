@@ -1,5 +1,14 @@
 # 💫 About Me:
- I’m currently working on improving my coding skills through small projects and coursework. <br> I’m looking to collaborate on beginner-friendly open-source projects. <br> I’m looking for help with learning best practices in Python / Java / Web Dev.  <br> I’m currently learning python.<br> Ask me about my journey as a student learning programming.<br> Fun fact: I love drinking coffee ,<br>                  Watching movies and series of all languages especially kdramas,<br>                   listening music , etc.<br>
+
+- 🔭 I’m currently working on improving my coding skills through small projects and coursework  
+- 👯 I’m looking to collaborate on beginner-friendly open-source projects  
+- 🤝 I’m looking for help with learning best practices in Python, Java, and Web Development  
+- 🌱 I’m currently learning **Python**  
+- 💬 Ask me about my journey as a student learning programming  
+- ⚡ Fun fact:  
+   - I love drinking coffee ☕  
+   - Enjoy watching movies & series in all languages (especially K-dramas 🎬)  
+   - Listening to music 🎧  
 
 
 ## 🌐 Socials:

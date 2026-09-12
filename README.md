@@ -7,7 +7,7 @@
 - 💬 Ask me about my journey as a student learning programming  
 - ⚡ Fun fact:  
    - I love drinking coffee ☕  
-   - Enjoy watching movies & series in all languages (especially K-dramas 🎬)  
+   - Enjoy watching movies & series  
    - Listening to music 🎧  
 
 

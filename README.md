@@ -3,7 +3,7 @@
 - 🔭 I’m currently working on improving my coding skills through small projects and coursework  
 - 👯 I’m looking to collaborate on beginner-friendly open-source projects  
 - 🤝 I’m looking for help with learning best practices in Python, Java, and Web Development  
-- 🌱 I’m currently learning **Python**  
+- 🌱 I’m currently learning **Java**  
 - 💬 Ask me about my journey as a student learning programming  
 - ⚡ Fun fact:  
    - I love drinking coffee ☕  
